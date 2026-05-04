@@ -1,0 +1,1 @@
+C:\Users\PC\Desktop\config_client\target\debug\libconfig_client.rlib: C:\Users\PC\Desktop\config_client\src\cache.rs C:\Users\PC\Desktop\config_client\src\client.rs C:\Users\PC\Desktop\config_client\src\http.rs C:\Users\PC\Desktop\config_client\src\lib.rs C:\Users\PC\Desktop\config_client\src\tcp.rs
